@@ -1,0 +1,19 @@
+```python
+import random
+
+def generate_random_sentence():
+    subjects = ["I", "You", "He", "She", "They"]
+    verbs = ["eat", "sleep", "run", "jump", "play"]
+    adjectives = ["beautiful", "smart", "funny", "kind", "friendly"]
+
+    subject = random.choice(subjects)
+    verb = random.choice(verbs)
+    adjective = random.choice(adjectives)
+
+    sentence = f"{subject} {verb} like a {adjective} person."
+
+    return sentence
+
+for _ in range(10):
+    print(generate_random_sentence())
+```
